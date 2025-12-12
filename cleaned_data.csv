@@ -1,0 +1,241 @@
+country,country_normalized,population,population_raw,date
+World,world,8232000000,8232000000,2025-06-13
+India,india,1417492000,1417492000,2025-07-01
+China,china,1408280000,1408280000,2024-12-31
+United States,united states,340110988,340110988,2024-07-01
+Indonesia,indonesia,284438782,284438782,2025-06-30
+Pakistan,pakistan,241499431,241499431,2023-03-01
+Nigeria,nigeria,223800000,223800000,2023-07-01
+Brazil,brazil,213421037,213421037,2025-07-01
+Bangladesh,bangladesh,169828911,169828911,2022-06-14
+Russia,russia,146028325,146028325,2025-01-01
+Mexico,mexico,130760049,130760049,2025-09-30
+Japan,japan,123190000,123190000,2025-11-01
+Philippines,philippines,114123600,114123600,2025-07-01
+Democratic Republic of the Congo,democratic republic of the congo,112832000,112832000,2025-07-01
+Ethiopia,ethiopia,111652998,111652998,2025-07-01
+Egypt,egypt,107271260,107271260,2025-01-01
+Vietnam,vietnam,101343800,101343800,2024-12-31
+Iran,iran,85961000,85961000,2024-03-20
+Turkey,turkey,85664944,85664944,2024-12-31
+Germany,germany,83491249,83491249,2025-06-30
+United Kingdom,united kingdom,69487000,69487000,2025-06-30
+France,france,68736000,68736000,2025-11-01
+Tanzania,tanzania,68153004,68153004,2025-07-01
+Thailand,thailand,65826149,65826149,2025-11-30
+South Africa,south africa,63100945,63100945,2025-06-30
+Italy,italy,58925596,58925596,2025-08-31
+Kenya,kenya,53330978,53330978,2025-07-01
+Colombia,colombia,53057212,53057212,2025-01-01
+Sudan,sudan,51662000,51662000,2025-07-01
+Myanmar,myanmar,51316756,51316756,2024-10-15
+South Korea,south korea,51143421,51143421,2025-10-31
+Spain,spain,49442844,49442844,2025-10-01
+Algeria,algeria,47400000,47400000,2025-01-01
+Argentina,argentina,46387098,46387098,2025-07-01
+Iraq,iraq,46118793,46118793,2025-02-24
+Uganda,uganda,45905417,45905417,2024-05-10
+Afghanistan,afghanistan,43844000,43844000,2025-07-01
+Canada,canada,41651653,41651653,2025-07-01
+Uzbekistan,uzbekistan,38069116,38069116,2025-10-01
+Poland,poland,37376000,37376000,2025-09-30
+Morocco,morocco,36828330,36828330,2024-09-01
+Angola,angola,36604681,36604681,2024-09-19
+Saudi Arabia,saudi arabia,35300280,35300280,2024-07-01
+Peru,peru,34350244,34350244,2025-07-01
+Malaysia,malaysia,34281100,34281100,2025-09-30
+Mozambique,mozambique,34090466,34090466,2025-07-01
+Ghana,ghana,33742380,33742380,2025-07-01
+Ukraine,ukraine,32862000,32862000,2025-04-01
+Yemen,yemen,32684503,32684503,2023-07-01
+Madagascar,madagascar,31727042,31727042,2025-07-01
+Ivory Coast,ivory coast,31719275,31719275,2024-12-31
+Nepal,nepal,29911840,29911840,2025-12-12
+Cameroon,cameroon,29442327,29442327,2025-07-01
+Venezuela,venezuela,28517000,28517000,2025-07-01
+Australia,australia,27536874,27536874,2025-03-31
+Niger,niger,26312034,26312034,2024-07-01
+Syria,syria,26019711,26019711,2025-07-01
+North Korea,north korea,25950000,25950000,2024-07-01
+Burkina Faso,burkina faso,24070553,24070553,2025-07-01
+Taiwan,taiwan,23317031,23317031,2025-09-30
+Mali,mali,22395489,22395489,2022-06-15
+Sri Lanka,sri lanka,21763170,21763170,2024-12-19
+Malawi,malawi,20734262,20734262,2025-07-01
+Kazakhstan,kazakhstan,20464077,20464077,2025-11-01
+Chile,chile,20206953,20206953,2025-06-30
+Zambia,zambia,19693423,19693423,2022-09-08
+Somalia,somalia,19655000,19655000,2025-07-01
+Chad,chad,19340757,19340757,2025-07-01
+Romania,romania,19036031,19036031,2025-01-01
+Senegal,senegal,18593258,18593258,2024-07-01
+Netherlands,netherlands,18130662,18130662,2025-10-31
+Ecuador,ecuador,18103660,18103660,2025-07-01
+Guatemala,guatemala,18079810,18079810,2025-07-01
+Cambodia,cambodia,17577760,17577760,2025-07-01
+Zimbabwe,zimbabwe,17073087,17073087,2025-07-01
+South Sudan,south sudan,15786898,15786898,2025-07-01
+Guinea,guinea,14363931,14363931,2025-07-01
+Rwanda,rwanda,14104969,14104969,2025-07-01
+Benin,benin,13224860,13224860,2025-07-01
+Burundi,burundi,12332788,12332788,2024-08-16
+Tunisia,tunisia,11972169,11972169,2024-11-06
+Belgium,belgium,11917402,11917402,2025-10-01
+Haiti,haiti,11867032,11867032,2024-07-01
+Jordan,jordan,11734000,11734000,2024-12-31
+Bolivia,bolivia,11365333,11365333,2024-03-23
+United Arab Emirates,united arab emirates,11294243,11294243,2024-12-31
+Czech Republic,czech republic,10882341,10882341,2025-06-30
+Dominican Republic,dominican republic,10771504,10771504,2022-11-10
+Portugal,portugal,10749635,10749635,2024-12-31
+Sweden,sweden,10610485,10610485,2025-10-31
+Tajikistan,tajikistan,10499000,10499000,2025-01-01
+Greece,greece,10400720,10400720,2024-01-01
+Azerbaijan,azerbaijan,10253647,10253647,2025-10-01
+Papua New Guinea,papua new guinea,10185363,10185363,2024-06-16
+Israel,israel,10147200,10147200,2025-09-30
+Honduras,honduras,9892632,9892632,2024-07-01
+Cuba,cuba,9748007,9748007,2024-12-31
+Hungary,hungary,9539502,9539502,2025-01-01
+Austria,austria,9216459,9216459,2025-10-01
+Belarus,belarus,9109280,9109280,2025-01-01
+Switzerland,switzerland,9104063,9104063,2025-09-30
+Sierra Leone,sierra leone,9077691,9077691,2025-07-01
+Togo,togo,8095498,8095498,2022-11-08
+Laos,laos,7647000,7647000,2024-07-01
+Hong Kong (China),hong kong (china),7527500,7527500,2025-06-30
+Libya,libya,7459000,7459000,2025-07-01
+Kyrgyzstan,kyrgyzstan,7281800,7281800,2025-01-01
+Turkmenistan,turkmenistan,7057841,7057841,2022-12-17
+Nicaragua,nicaragua,6803886,6803886,2023-06-30
+Serbia,serbia,6567783,6567783,2025-01-01
+Central African Republic,central african republic,6470307,6470307,2024-07-01
+Bulgaria,bulgaria,6437360,6437360,2024-12-31
+Republic of the Congo,republic of the congo,6142180,6142180,2023-05-17
+Singapore,singapore,6110200,6110200,2025-06-30
+Paraguay,paraguay,6109644,6109644,2022-11-09
+El Salvador,el salvador,6029976,6029976,2024-05-02
+Denmark,denmark,6024684,6024684,2025-11-01
+Finland,finland,5655715,5655715,2025-10-31
+Norway,norway,5618354,5618354,2025-09-30
+Lebanon,lebanon,5490000,5490000,2021-07-01
+Palestine,palestine,5483450,5483450,2023-01-01
+Ireland,ireland,5458600,5458600,2025-04-01
+Slovakia,slovakia,5413191,5413191,2025-09-30
+Oman,oman,5356019,5356019,2025-10-31
+New Zealand,new zealand,5334200,5334200,2025-09-30
+Liberia,liberia,5248621,5248621,2022-11-10
+Costa Rica,costa rica,5191824,5191824,2025-06-30
+Mauritania,mauritania,4927532,4927532,2023-12-25
+Kuwait,kuwait,4881254,4881254,2025-01-01
+Panama,panama,4064780,4064780,2023-01-08
+Croatia,croatia,3866233,3866233,2024-07-01
+Georgia,georgia,3704500,3704500,2025-01-01
+Eritrea,eritrea,3607000,3607000,2025-07-01
+Mongolia,mongolia,3544835,3544835,2024-12-31
+Uruguay,uruguay,3499451,3499451,2023-05-31
+Bosnia and Herzegovina,bosnia and herzegovina,3422000,3422000,2023-07-01
+Puerto Rico (US),puerto rico (us),3203295,3203295,2024-07-01
+Qatar,qatar,3173024,3173024,2024-11-30
+Armenia,armenia,3076200,3076200,2025-01-01
+Namibia,namibia,3022401,3022401,2023-09-24
+Lithuania,lithuania,2895826,2895826,2025-11-01
+Jamaica,jamaica,2774538,2774538,2022-09-12
+Gabon,gabon,2469296,2469296,2025-07-01
+Gambia,gambia,2422712,2422712,2024-05-01
+Moldova,moldova,2381300,2381300,2025-01-01
+Albania,albania,2363314,2363314,2025-01-01
+Botswana,botswana,2359609,2359609,2022-03-18
+Slovenia,slovenia,2130986,2130986,2025-07-01
+Lesotho,lesotho,2116427,2116427,2024-12-12
+Latvia,latvia,1827800,1827800,2025-10-01
+North Macedonia,north macedonia,1822612,1822612,2024-12-31
+Guinea-Bissau,guinea-bissau,1781308,1781308,2023-07-01
+Equatorial Guinea,equatorial guinea,1668768,1668768,2024-07-01
+Bahrain,bahrain,1594654,1594654,2024-12-31
+Kosovo,kosovo,1585566,1585566,2024-04-04
+Timor-Leste,timor-leste,1391221,1391221,2025-07-01
+Estonia,estonia,1369995,1369995,2025-01-01
+Trinidad and Tobago,trinidad and tobago,1367764,1367764,2025-06-30
+Mauritius,mauritius,1243741,1243741,2025-07-01
+Eswatini,eswatini,1235549,1235549,2024-07-01
+Djibouti,djibouti,1066809,1066809,2024-05-20
+Cyprus,cyprus,966400,966400,2023-12-31
+Comoros,comoros,919901,919901,2025-12-12
+Fiji,fiji,900869,900869,2025-01-01
+Bhutan,bhutan,784043,784043,2025-12-12
+Guyana,guyana,772975,772975,2021-07-01
+Solomon Islands,solomon islands,750325,750325,2024-07-01
+Macau (China),macau (china),686600,686600,2025-09-30
+Luxembourg,luxembourg,681973,681973,2025-01-01
+Montenegro,montenegro,623327,623327,2025-01-01
+Suriname,suriname,616500,616500,2021-07-01
+Western Sahara (disputed),western sahara (disputed),600904,600904,2025-07-01
+Malta,malta,574250,574250,2024-12-31
+Maldives,maldives,515132,515132,2022-09-13
+Cape Verde,cape verde,491233,491233,2021-06-16
+Northern Cyprus,northern cyprus,476214,476214,2023-12-31
+Brunei,brunei,455500,455500,2024-07-01
+Belize,belize,417634,417634,2025-07-01
+Bahamas,bahamas,398165,398165,2022-04-04
+Iceland,iceland,393160,393160,2025-10-01
+Transnistria,transnistria,367776,367776,2024-03-31
+Vanuatu,vanuatu,321409,321409,2024-07-01
+French Polynesia (France),french polynesia (france),279500,279500,2024-12-31
+Barbados,barbados,267800,267800,2022-12-31
+New Caledonia (France),new caledonia (france),264596,264596,2025-01-01
+Abkhazia,abkhazia,244236,244236,2022-01-01
+São Tomé and Príncipe,são tomé and príncipe,209607,209607,2024-12-12
+Samoa,samoa,205557,205557,2021-11-06
+Saint Lucia,saint lucia,184100,184100,2023-07-01
+Curaçao (Netherlands),curaçao (netherlands),156115,156115,2025-01-01
+Guam (US),guam (us),153836,153836,2020-04-01
+Seychelles,seychelles,122729,122729,2025-06-30
+Kiribati,kiribati,120740,120740,2021-07-01
+Saint Vincent and the Grenadines,saint vincent and the grenadines,110872,110872,2022-07-01
+Grenada,grenada,109021,109021,2021-12-12
+Aruba (Netherlands),aruba (netherlands),108880,108880,2025-03-31
+Micronesia,micronesia,105564,105564,2025-12-12
+Antigua and Barbuda,antigua and barbuda,103603,103603,2024-01-01
+Jersey (UK),jersey (uk),103267,103267,2021-03-21
+Tonga,tonga,100179,100179,2021-11-30
+Andorra,andorra,88881,88881,2025-10-31
+U.S. Virgin Islands (US),u.s. virgin islands (us),87146,87146,2020-04-01
+Cayman Islands (UK),cayman islands (uk),84738,84738,2023-12-31
+Isle of Man (UK),isle of man (uk),84530,84530,2023-04-01
+Dominica,dominica,67408,67408,2017-12-31
+Guernsey (UK),guernsey (uk),64781,64781,2023-12-31
+Bermuda (UK),bermuda (uk),64055,64055,2021-07-01
+Greenland (Denmark),greenland (denmark),56542,56542,2025-01-01
+South Ossetia,south ossetia,56520,56520,2021-12-31
+Faroe Islands (Denmark),faroe islands (denmark),54870,54870,2025-11-01
+Saint Kitts and Nevis,saint kitts and nevis,51320,51320,2022-12-12
+Turks and Caicos Islands (UK),turks and caicos islands (uk),50828,50828,2024-07-01
+American Samoa (US),american samoa (us),49710,49710,2020-04-01
+Northern Mariana Islands (US),northern mariana islands (us),47329,47329,2020-04-01
+Marshall Islands,marshall islands,42418,42418,2021-09-30
+Sint Maarten (Netherlands),sint maarten (netherlands),41349,41349,2024-01-01
+Liechtenstein,liechtenstein,40886,40886,2024-12-31
+British Virgin Islands (UK),british virgin islands (uk),39471,39471,2024-07-01
+Monaco,monaco,38423,38423,2024-12-31
+Gibraltar (UK),gibraltar (uk),38196,38196,2022-11-14
+San Marino,san marino,34154,34154,2025-10-31
+Saint Martin (France),saint martin (france),31496,31496,2025-01-01
+Palau,palau,16733,16733,2021-07-01
+Anguilla (UK),anguilla (uk),16010,16010,2024-12-31
+Cook Islands (New Zealand),cook islands (new zealand),15040,15040,2021-07-01
+Nauru,nauru,11680,11680,2021-10-30
+Wallis and Futuna (France),wallis and futuna (france),11620,11620,2023-07-24
+Tuvalu,tuvalu,10643,10643,2022-12-12
+Saint Barthélemy (France),saint barthélemy (france),10562,10562,2025-01-01
+Saint Pierre and Miquelon (France),saint pierre and miquelon (france),5819,5819,2025-01-01
+"Saint Helena, Ascension and Tristan da Cunha (UK)","saint helena, ascension and tristan da cunha (uk)",5651,5651,2021-07-01
+Montserrat (UK),montserrat (uk),4386,4386,2023-09-23
+Falkland Islands (UK),falkland islands (uk),3662,3662,2021-10-10
+Tokelau (New Zealand),tokelau (new zealand),2608,2608,2025-01-01
+Norfolk Island (Australia),norfolk island (australia),2188,2188,2021-01-01
+Christmas Island (Australia),christmas island (australia),1692,1692,2021-01-01
+Niue (New Zealand),niue (new zealand),1681,1681,2022-11-11
+Vatican City,vatican city,882,882,2024-12-31
+Cocos (Keeling) Islands (Australia),cocos (keeling) islands (australia),593,593,2020-06-30
+Pitcairn Islands (UK),pitcairn islands (uk),35,35,2023-07-01

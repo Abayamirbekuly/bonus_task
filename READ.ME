@@ -1,0 +1,34 @@
+# Bonus Task: Web Scraping → Kafka Mini-Pipeline
+
+## URL страницы
+https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+
+## Описание данных
+Таблица содержит:
+- `location` (страна или территория)
+- `population` (население)
+- `% of world` (доля в мире)
+- `date` (дата оценки)
+- `source` (официальный источник)
+- `notes` (заметки)
+
+## Шаги очистки
+1. Переименованы колонки в удобные: `country`, `population`, `date` и т.д.
+2. Удалены лишние пробелы из названий стран.
+3. Убраны ссылки и лишние символы из чисел населения.
+4. Преобразованы числовые столбцы в числа.
+5. Создано поле `country_normalized` с именами стран в нижнем регистре.
+
+## Kafka
+- Топик: `bonus_22b22b1520`
+- Каждая строка таблицы отправляется как JSON:
+```json
+{
+  "country": "China",
+  "country_normalized": "china",
+  "population": 1412600000,
+  "population_raw": "1,412,600,000",
+  "date": "2023-07-01",
+  "_sent_ts": 1765824000,
+  "_source_topic": "bonus_22b22b1520"
+}
